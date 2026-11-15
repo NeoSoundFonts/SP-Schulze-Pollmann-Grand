@@ -1,0 +1,538 @@
+// Sfz exported from a sf2 file with Polyphone
+// Name      : Closed_Lid.sf2
+// Author    : Simone Piervergili (SFZ Conversion by Yingchun Soul)
+// Copyright : Libre
+// Date      : 2026/11/15
+// Comment   : 
+
+<group>
+ampeg_release=1
+tune=18
+loop_mode=loop_continuous
+ampeg_attack=0.001
+amplfo_freq=8.176
+fillfo_freq=8.176
+pitchlfo_freq=8.176
+fil_type=lpf_2p
+cutoff=19913
+
+<region>
+sample=samples\SP-Piano-CL 021.wav
+volume=3
+lokey=0 hikey=21
+pitch_keycenter=21
+offset=0
+end=203314
+loop_start=162944
+loop_end=179383
+
+<region>
+sample=samples\SP-Piano-CL 024.wav
+volume=3
+lokey=22 hikey=24
+pitch_keycenter=24
+offset=0
+end=182232
+loop_start=140187
+loop_end=154996
+
+<region>
+sample=samples\SP-Piano-CL 026.wav
+volume=3
+lokey=25 hikey=26
+pitch_keycenter=26
+offset=0
+end=218843
+loop_start=198582
+loop_end=216494
+
+<region>
+sample=samples\SP-Piano-CL 028.wav
+volume=3
+lokey=27 hikey=28
+pitch_keycenter=28
+offset=0
+end=207930
+loop_start=182271
+loop_end=199109
+
+<region>
+sample=samples\SP-Piano-CL 029.wav
+volume=3
+lokey=29 hikey=29
+pitch_keycenter=29
+offset=0
+end=215089
+loop_start=179841
+loop_end=197333
+
+<region>
+sample=samples\SP-Piano-CL 031.wav
+volume=3
+lokey=30 hikey=31
+pitch_keycenter=31
+offset=0
+end=185752
+loop_start=155466
+loop_end=170606
+
+<region>
+sample=samples\SP-Piano-CL 033.wav
+volume=3
+lokey=32 hikey=33
+pitch_keycenter=33
+offset=0
+end=222023
+loop_start=167743
+loop_end=185703
+
+<region>
+sample=samples\SP-Piano-CL 035.wav
+volume=3
+lokey=34 hikey=35
+pitch_keycenter=35
+offset=0
+end=241423
+loop_start=199865
+loop_end=219442
+
+<region>
+sample=samples\SP-Piano-CL 036.wav
+volume=3
+lokey=36 hikey=36
+pitch_keycenter=36
+offset=0
+end=208135
+loop_start=158805
+loop_end=175927
+
+<region>
+sample=samples\SP-Piano-CL 038.wav
+volume=3
+lokey=37 hikey=38
+pitch_keycenter=38
+offset=0
+end=196150
+loop_start=176870
+loop_end=192712
+
+<region>
+sample=samples\SP-Piano-CL 040.wav
+volume=3
+lokey=39 hikey=40
+pitch_keycenter=40
+offset=0
+end=187942
+loop_start=169677
+loop_end=184882
+
+<region>
+sample=samples\SP-Piano-CL 041.wav
+volume=3
+lokey=41 hikey=41
+pitch_keycenter=41
+offset=0
+end=207082
+loop_start=159009
+loop_end=175938
+
+<region>
+sample=samples\SP-Piano-CL 043.wav
+volume=3
+lokey=42 hikey=43
+pitch_keycenter=43
+offset=0
+end=231137
+loop_start=201203
+loop_end=219894
+
+<region>
+sample=samples\SP-Piano-CL 045.wav
+volume=3
+lokey=44 hikey=45
+pitch_keycenter=45
+offset=0
+end=221930
+loop_start=196574
+loop_end=214818
+
+<region>
+sample=samples\SP-Piano-CL 047.wav
+volume=3
+lokey=46 hikey=47
+pitch_keycenter=47
+offset=0
+end=211871
+loop_start=186321
+loop_end=203675
+
+<region>
+sample=samples\SP-Piano-CL 048.wav
+volume=3
+lokey=48 hikey=48
+pitch_keycenter=48
+offset=0
+end=311157
+loop_start=291236
+loop_end=311157
+
+<region>
+sample=samples\SP-Piano-CL 050.wav
+volume=3
+lokey=49 hikey=50
+pitch_keycenter=50
+offset=0
+end=297789
+loop_start=279170
+loop_end=297789
+
+<region>
+sample=samples\SP-Piano-CL 052.wav
+volume=3
+lokey=51 hikey=52
+pitch_keycenter=52
+offset=0
+end=270421
+loop_start=259687
+loop_end=270421
+
+<region>
+sample=samples\SP-Piano-CL 053.wav
+volume=3
+lokey=53 hikey=53
+pitch_keycenter=53
+offset=0
+end=296525
+loop_start=287079
+loop_end=296525
+
+<region>
+sample=samples\SP-Piano-CL 055.wav
+volume=3
+lokey=54 hikey=55
+pitch_keycenter=55
+offset=0
+end=248607
+loop_start=236843
+loop_end=248607
+
+<region>
+sample=samples\SP-Piano-CL 057.wav
+volume=3
+lokey=56 hikey=57
+pitch_keycenter=57
+offset=0
+end=319910
+loop_start=299283
+loop_end=319910
+
+<region>
+sample=samples\SP-Piano-CL 059.wav
+volume=3
+lokey=58 hikey=59
+pitch_keycenter=59
+offset=0
+end=288854
+loop_start=274018
+loop_end=288854
+
+<region>
+sample=samples\SP-Piano-CL 060.wav
+volume=3
+lokey=60 hikey=60
+pitch_keycenter=60
+offset=0
+end=266556
+loop_start=240490
+loop_end=266556
+
+<region>
+sample=samples\SP-Piano-CL 062.wav
+volume=3
+lokey=61 hikey=62
+pitch_keycenter=62
+offset=0
+end=273966
+loop_start=257215
+loop_end=273966
+
+<region>
+sample=samples\SP-Piano-CL 064.wav
+volume=3
+lokey=63 hikey=64
+pitch_keycenter=64
+offset=0
+end=315474
+loop_start=304857
+loop_end=315474
+
+<region>
+sample=samples\SP-Piano-CL 065.wav
+volume=3
+lokey=65 hikey=65
+pitch_keycenter=65
+offset=0
+end=267383
+loop_start=257972
+loop_end=267383
+
+<region>
+sample=samples\SP-Piano-CL 067.wav
+volume=3
+lokey=66 hikey=67
+pitch_keycenter=67
+offset=0
+end=294382
+loop_start=277607
+loop_end=294382
+
+<region>
+sample=samples\SP-Piano-CL 069.wav
+volume=3
+lokey=68 hikey=69
+pitch_keycenter=69
+offset=0
+end=288235
+loop_start=271238
+loop_end=288235
+
+<region>
+sample=samples\SP-Piano-CL 071.wav
+volume=3
+lokey=70 hikey=71
+pitch_keycenter=71
+offset=0
+end=326720
+loop_start=312585
+loop_end=326720
+
+<region>
+sample=samples\SP-Piano-CL 072.wav
+volume=3
+lokey=72 hikey=72
+pitch_keycenter=72
+offset=0
+end=305551
+loop_start=292960
+loop_end=305551
+
+<region>
+sample=samples\SP-Piano-CL 074.wav
+volume=3
+lokey=73 hikey=74
+pitch_keycenter=74
+offset=0
+end=351172
+loop_start=341312
+loop_end=351172
+
+<region>
+sample=samples\SP-Piano-CL 076.wav
+volume=3
+lokey=75 hikey=76
+pitch_keycenter=76
+offset=0
+end=326251
+loop_start=305142
+loop_end=326251
+
+<region>
+sample=samples\SP-Piano-CL 077.wav
+volume=3
+lokey=77 hikey=77
+pitch_keycenter=77
+offset=0
+end=314633
+loop_start=292959
+loop_end=314633
+
+<region>
+sample=samples\SP-Piano-CL 079.wav
+volume=3
+lokey=78 hikey=79
+pitch_keycenter=79
+offset=0
+end=281786
+loop_start=264741
+loop_end=281786
+
+<region>
+sample=samples\SP-Piano-CL 081.wav
+volume=3
+lokey=80 hikey=81
+pitch_keycenter=81
+offset=0
+end=285285
+loop_start=266739
+loop_end=285285
+
+<region>
+sample=samples\SP-Piano-CL 083.wav
+volume=3
+lokey=82 hikey=83
+pitch_keycenter=83
+offset=0
+end=320135
+loop_start=295042
+loop_end=320135
+
+<region>
+sample=samples\SP-Piano-CL 084.wav
+volume=3
+lokey=84 hikey=84
+pitch_keycenter=84
+offset=0
+end=247249
+loop_start=228964
+loop_end=247249
+
+<region>
+sample=samples\SP-Piano-CL 086.wav
+volume=3
+lokey=85 hikey=86
+pitch_keycenter=86
+offset=0
+end=194881
+loop_start=180821
+loop_end=194881
+
+<region>
+sample=samples\SP-Piano-CL 088.wav
+volume=3
+lokey=87 hikey=88
+pitch_keycenter=88
+offset=0
+end=213216
+loop_start=198738
+loop_end=213216
+
+<region>
+sample=samples\SP-Piano-CL 089.wav
+volume=3
+lokey=89 hikey=89
+pitch_keycenter=89
+offset=0
+end=186184
+loop_start=170560
+loop_end=186184
+
+<region>
+sample=samples\SP-Piano-CL 091.wav
+volume=3
+lokey=90 hikey=91
+pitch_keycenter=91
+ampeg_release=9.99818
+offset=0
+end=225015
+loop_start=208211
+loop_end=225015
+
+<region>
+sample=samples\SP-Piano-CL 093.wav
+volume=3
+lokey=92 hikey=93
+pitch_keycenter=93
+ampeg_release=9.99818
+offset=0
+end=226879
+loop_start=205375
+loop_end=226879
+
+<region>
+sample=samples\SP-Piano-CL 095.wav
+volume=3
+lokey=94 hikey=95
+pitch_keycenter=95
+ampeg_release=9.99818
+offset=0
+end=216667
+loop_start=192113
+loop_end=216667
+
+<region>
+sample=samples\SP-Piano-CL 096.wav
+volume=3
+lokey=96 hikey=96
+pitch_keycenter=96
+ampeg_release=9.99818
+offset=0
+end=171156
+loop_start=148182
+loop_end=171156
+
+<region>
+sample=samples\SP-Piano-CL 098.wav
+volume=3
+lokey=97 hikey=98
+pitch_keycenter=98
+ampeg_release=9.99818
+offset=0
+end=170090
+loop_start=146523
+loop_end=170090
+
+<region>
+sample=samples\SP-Piano-CL 100.wav
+volume=3
+lokey=99 hikey=100
+pitch_keycenter=100
+ampeg_release=9.99818
+offset=0
+end=145824
+loop_start=127440
+loop_end=145824
+
+<region>
+sample=samples\SP-Piano-CL 101.wav
+volume=3
+lokey=101 hikey=101
+pitch_keycenter=101
+ampeg_release=9.99818
+offset=0
+end=193388
+loop_start=172646
+loop_end=193388
+
+<region>
+sample=samples\SP-Piano-CL 103.wav
+volume=3
+lokey=102 hikey=103
+pitch_keycenter=103
+ampeg_release=9.99818
+offset=0
+end=175545
+loop_start=153927
+loop_end=175545
+
+<region>
+sample=samples\SP-Piano-CL 105.wav
+volume=3
+lokey=104 hikey=105
+pitch_keycenter=105
+ampeg_release=9.99818
+offset=0
+end=142621
+loop_start=122002
+loop_end=142621
+
+<region>
+sample=samples\SP-Piano-CL 107.wav
+volume=3
+lokey=106 hikey=107
+pitch_keycenter=107
+ampeg_release=9.99818
+offset=0
+end=149929
+loop_start=130445
+loop_end=149929
+
+<region>
+sample=samples\SP-Piano-CL 108.wav
+volume=3
+lokey=108 hikey=127
+pitch_keycenter=108
+ampeg_release=9.99818
+offset=0
+end=130244
+loop_start=105096
+loop_end=130244
